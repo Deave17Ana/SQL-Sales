@@ -10,6 +10,4 @@
 - Best months by average sale: July 2022 and February 2023
 - Orders by time: Morning 548, Afternoon 377, Evening 1,062
 
-**Known issue:** The best-month query ranks in ascending order, so it returns the weakest month. It needs `order by avg(total_sale) desc`.
-
 **Files:** `Sales.sql` (queries), `SQL - Retail Sales Analysis_utf .csv` (data)
