@@ -114,7 +114,7 @@ select * from (
 select extract(year from sale_date) as year, 
 		extract(month from sale_date) as month,
 		avg(total_sale)as avgsale,
-		rank()over(partition by extract(year from sale_date) order by avg(total_sale))as rank
+		rank()over(partition by extract(year from sale_date) order by avg(total_sale) desc)as rank
 		from retail_sales
 		group by 1,2) as t1
 where rank =1
